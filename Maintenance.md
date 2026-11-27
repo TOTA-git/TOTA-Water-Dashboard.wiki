@@ -27,7 +27,7 @@ This wiki is intended to serve as a technical handover document for future TOTA 
 
 The data is refreshed daily using a Github Action Workflow (refresh_data.yml). When the data is refresh it is pushed/committed to this repo, this triggers the Posit Connect Cloud to republish the dashboard with the new refreshed data. 
 
-*Everytime a commit is made in the repo, the dashbaord is republished.*
+*Every time a commit is made in the repo, the dashboard is republished.*
 
 The dashboard is structured using standard R Shiny files.
 
